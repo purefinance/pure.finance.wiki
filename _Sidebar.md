@@ -1,4 +1,4 @@
-### Translating Pure.Finance contents
+### Translating contents
 
 - For standalone Translators: [How to join into Vesper App translation process](https://github.com/purefinance/pure.finance/wiki/Translation-for-standalone-translators:-How-to-join-into-Pure-Finance-App-translation-process)
 - For Content Managers: [How to invite collaborators to the translation process](https://github.com/purefinance/pure.finance/wiki/Editing-For-Content-Managers:-How-to-invite-collaborators-to-the-translation-process)
