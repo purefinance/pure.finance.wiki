@@ -4,3 +4,11 @@ Welcome to the **Pure Finance** wiki!
 
 - [Merkle Claims](https://github.com/purefinance/pure.finance/wiki/Merkle-Claims)
 - [Sablier Claims](https://github.com/purefinance/pure.finance/wiki/Sablier-Claims)
+
+
+## Contributing to Pure.Finance
+
+### Translating contents
+- For standalone Translators: How to join into Vesper App translation process
+- For Content Managers: How to invite collaborators to the translation process
+- For Devs: How to translate Vesper App to other languages
