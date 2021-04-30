@@ -1,4 +1,4 @@
-### test custom sidebar
+### Translating Pure.Finance contents
 
 
 adefasdasdsad
